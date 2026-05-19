@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>MoodMate | Your Mind. Your Mood.</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-icon">🌿</span>
+        <span>MoodMate</span>
+      </div>
+      <div class="nav-links" id="navLinks">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#chatbot">AI Companion</a>
+      </div>
+      <div class="nav-actions">
+        <button id="darkModeToggle" class="icon-btn" title="Toggle dark mode">🌙</button>
+        <button class="hamburger" id="hamburger">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-orbs">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+    <div class="hero-content fade-in-up">
+      <div class="hero-pill">✨ Your personal emotional companion</div>
+      <h1>Your Mind.<br><em>Your Mood.</em></h1>
+      <p>Track your emotions, find clarity, and restore balance — one gentle moment at a time.</p>
+      <div class="hero-btns">
+        <button id="getStartedBtn" class="btn-primary" onclick="document.getElementById('dashboard').scrollIntoView({behavior:'smooth'})">Begin Your Journey</button>
+        <button class="btn-outline" onclick="document.getElementById('chatbot').scrollIntoView({behavior:'smooth'})">💬 Talk to AI</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong id="totalLogsHero">0</strong><span>Moods Logged</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong id="streakHero">0</strong><span>Day Streak</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>5</strong><span>Mood Types</span></div>
+      </div>
+    </div>
+    <div class="hero-image fade-in-right">
+      <div class="hero-img-wrap">
+        <img src="https://i.pinimg.com/736x/73/bc/00/73bc00fdb8a601651beac3199a4544b0.jpg" alt="Mood illustration">
+        <div class="img-badge img-badge1">😊 Happy Today!</div>
+        <div class="img-badge img-badge2">🔥 5 day streak</div>
+      </div>
+    </div>
+    <div class="floating-particles">
+      <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+      <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text fade-in-left">
+          <div class="section-label">About MoodMate</div>
+          <h2>What is<br><em>MoodMate?</em></h2>
+          <p>MoodMate is your personal emotional companion — a safe space to check in with yourself, track your feelings, and discover small moments of peace. Built with love to help you understand your emotional patterns.</p>
+          <div class="about-grid">
+            <div class="about-card">
+              <span>🎯</span>
+              <h3>Track</h3>
+              <p>Log your mood with intensity and journal your thoughts.</p>
+            </div>
+            <div class="about-card">
+              <span>💡</span>
+              <h3>Reflect</h3>
+              <p>Get personalized insights, quotes, and affirmations.</p>
+            </div>
+            <div class="about-card">
+              <span>🤖</span>
+              <h3>Chat</h3>
+              <p>Talk to your AI companion anytime you need support.</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-image fade-in-right">
+          <img src="https://i.pinimg.com/736x/03/01/50/030150da8ccb2469f5996061a561e490.jpg" alt="Mindfulness illustration">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Everything you need</div>
+        <h2>Designed for Your<br><em>Well-being</em></h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" data-delay="0">
+          <div class="feature-icon">🌱</div>
+          <h3>Mood Tracking</h3>
+          <p>Log emotions with intensity and see trends over time.</p>
+        </div>
+        <div class="feature-card" data-delay="100">
+          <div class="feature-icon">🤖</div>
+          <h3>AI Companion</h3>
+          <p>Chat with an empathetic AI trained to support your mental wellness.</p>
+        </div>
+        <div class="feature-card" data-delay="200">
+          <div class="feature-icon">🎵</div>
+          <h3>Music Therapy</h3>
+          <p>Curated YouTube playlists to match your mood.</p>
+        </div>
+        <div class="feature-card" data-delay="300">
+          <div class="feature-icon">🧘</div>
+          <h3>Calm Mode</h3>
+          <p>Guided breathing exercise with visual feedback.</p>
+        </div>
+        <div class="feature-card" data-delay="400">
+          <div class="feature-icon">🔥</div>
+          <h3>Focus Timer</h3>
+          <p>25-minute Pomodoro timer to stay productive.</p>
+        </div>
+        <div class="feature-card" data-delay="500">
+          <div class="feature-icon">📊</div>
+          <h3>Emotion Insights</h3>
+          <p>Weekly summaries, streak tracking, and gratitude log.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DASHBOARD -->
+  <section class="dashboard" id="dashboard">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Interactive</div>
+        <h2>Your Emotional<br><em>Dashboard</em></h2>
+      </div>
+      <div class="dashboard-grid">
+
+        <!-- Mood Selector -->
+        <div class="dashboard-card mood-selector">
+          <h3>How are you feeling?</h3>
+          <div class="mood-grid" id="moodGrid"></div>
+          <div class="intensity-container">
+            <label for="intensitySlider">Intensity: <span id="intensityValue">5</span> / 10</label>
+            <input type="range" id="intensitySlider" class="intensity-slider" min="1" max="10" value="5">
+          </div>
+          <button class="btn-primary log-btn" id="logMoodBtn" style="margin-top:16px; width:100%; opacity:0.4; pointer-events:none;">Log This Mood</button>
+        </div>
+
+        <!-- Result Card -->
+        <div class="dashboard-card result-card" id="resultCard">
+          <div class="result-placeholder" id="resultPlaceholder">
+            <span class="placeholder-icon">✨</span>
+            <p>Choose a mood to see personalized insights, quotes, and music.</p>
+          </div>
+          <div class="result-content hidden" id="resultContent">
+            <div class="mood-badge" id="activeMoodBadge"></div>
+            <p class="smart-message" id="smartMessage"></p>
+            <div class="quote-mini" id="quoteMini"></div>
+            <div class="affirmation" id="affirmation"></div>
+            <div class="playlist-section">
+              <h4 class="playlist-heading">🎧 Suggested Songs for Your Mood</h4>
+              <div id="playlistLinks" class="playlist-links"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Journal -->
+        <div class="dashboard-card journal-card">
+          <h3>✍️ Mini Mood Journal</h3>
+          <textarea id="journalInput" rows="3" placeholder="Write what's on your mind..."></textarea>
+          <button id="saveJournalBtn" class="btn-secondary">Save Entry</button>
+          <div class="journal-entries">
+            <h4>Previous entries</h4>
+            <ul id="journalList"></ul>
+          </div>
+        </div>
+
+        <!-- Insights -->
+        <div class="dashboard-card insights-card">
+          <h3>📊 Emotion Insights</h3>
+          <div id="insightsStats">
+            <p>Most frequent mood: <strong id="freqMood">—</strong></p>
+            <p>Total moods logged: <strong id="totalMoods">0</strong></p>
+          </div>
+          <div class="mood-history-mini" id="moodHistoryMini"></div>
+          <div class="streak-weather">
+            <span id="streakInfo">🔥 Streak: 0 days</span>
+            <span id="dateInfo">📅 Today</span>
+          </div>
+          <div class="gratitude-prompt" id="gratitudePrompt">
+            <p>✨ What's one thing you're grateful for?</p>
+            <input type="text" id="gratitudeInput" placeholder="I'm grateful for...">
+            <button id="saveGratitudeBtn" class="btn-secondary small">Save</button>
+          </div>
+          <div class="gratitudes-list" id="gratitudesList"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- AI CHATBOT SECTION -->
+  <section class="chatbot-section" id="chatbot">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Powered by Claude AI</div>
+        <h2>Your AI Mental<br><em>Wellness Companion</em></h2>
+        <p class="section-desc">Chat with an empathetic AI companion that understands your emotions and offers gentle support.</p>
+      </div>
+
+      <!-- API Key Setup -->
+      <div class="api-setup-banner" id="apiSetupBanner">
+        <div class="api-banner-content">
+          <span class="api-banner-icon">🔑</span>
+          <div>
+            <strong>Set up your AI Companion</strong>
+            <p>Enter your Anthropic API key to enable the AI chatbot. Get yours free at <a href="https://console.anthropic.com" target="_blank">console.anthropic.com</a></p>
+          </div>
+          <button class="btn-primary" id="showApiInputBtn">Setup API Key</button>
+        </div>
+      </div>
+
+      <div class="api-key-form hidden" id="apiKeyForm">
+        <div class="api-key-inner">
+          <h4>🔐 Enter your Anthropic API Key</h4>
+          <p>Your key is stored only in your browser. Never shared.</p>
+          <div class="api-input-row">
+            <input type="password" id="apiKeyInput" placeholder="sk-ant-api03-..." class="api-input">
+            <button id="saveApiKeyBtn" class="btn-primary">Save Key</button>
+          </div>
+          <p class="api-steps"><strong>How to get your API key:</strong><br>
+            1. Go to <a href="https://console.anthropic.com" target="_blank">console.anthropic.com</a><br>
+            2. Sign up / Log in<br>
+            3. Click "API Keys" in the sidebar<br>
+            4. Click "Create Key" → Copy it → Paste above
+          </p>
+        </div>
+      </div>
+
+      <!-- Chat Interface -->
+      <div class="chat-container" id="chatContainer">
+        <div class="chat-header">
+          <div class="chat-avatar">🌿</div>
+          <div>
+            <strong>Moodly</strong>
+            <span class="chat-status" id="chatStatus">● Ready to chat</span>
+          </div>
+          <button class="btn-outline small" id="clearChatBtn">Clear Chat</button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+          <div class="chat-msg bot">
+            <div class="msg-bubble">Hi! I'm Moodly, your AI wellness companion 🌿 I'm here to listen, support, and help you navigate your emotions. How are you feeling today?</div>
+          </div>
+        </div>
+        <div class="chat-input-area">
+          <div class="quick-prompts" id="quickPrompts">
+            <button onclick="sendQuickPrompt('I am feeling anxious today')">😟 Feeling anxious</button>
+            <button onclick="sendQuickPrompt('I need some motivation')">⚡ Need motivation</button>
+            <button onclick="sendQuickPrompt('I am feeling happy and want to share')">😊 I am happy!</button>
+            <button onclick="sendQuickPrompt('Help me with a breathing exercise')">🧘 Breathing help</button>
+          </div>
+          <div class="chat-input-row">
+            <textarea id="chatInput" placeholder="Type your message... (Shift+Enter for new line)" rows="1"></textarea>
+            <button id="sendChatBtn" class="send-btn">➤</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALM MODE -->
+  <section class="calm-section" id="calm">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Breathe</div>
+        <h2>🧘 Calm Mode</h2>
+      </div>
+      <div class="calm-container">
+        <div class="breathing-ring">
+          <div class="breathing-circle" id="breathingCircle"></div>
+        </div>
+        <div class="breathing-text" id="breathingText">Inhale</div>
+        <div class="breathing-timer" id="breathingTimer">4</div>
+        <p class="calm-note">Follow the rhythm — 4s inhale · 4s hold · 6s exhale</p>
+        <button class="btn-outline" id="toggleBreathing">▶ Start</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOCUS TRIGGER -->
+  <div class="focus-trigger">
+    <button id="focusBtn" class="btn-focus">🔥 Focus Mode (25 min)</button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">🌿 MoodMate</div>
+      <p>A mindful companion for your emotional well-being.</p>
+      <p class="footer-copy">© 2025 MoodMate — Made with 💜</p>
+    </div>
+  </footer>
+
+  <!-- FOCUS MODAL -->
+  <div id="focusModal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close-modal" id="closeFocusModal">&times;</span>
+      <h2>🔥 Focus Mode</h2>
+      <div class="timer-display" id="timerDisplay">25:00</div>
+      <div class="timer-controls">
+        <button id="timerStartPause" class="timer-btn">Start</button>
+        <button id="timerReset" class="timer-btn">Reset</button>
+      </div>
+      <p class="focus-note">Stay focused. You've got this. 💪</p>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
